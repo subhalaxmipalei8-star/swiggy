@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swiggy Stylish Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar">
+    <div class="logo">🍴 Swiggy</div>
+    <div class="location">
+      <span>📍 Cuttack</span>
+      <select>
+        <option>Rajendra Nagar</option>
+        <option>Kajidhia</option>
+        <option>Smart City</option>
+      </select>
+    </div>
+    <input class="search" type="text" placeholder="🔍 Search for food or restaurants">
+    <button class="login">Login</button>
+    <div class="cart">🛒</div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Order Your <span>Favorite Food</span></h1>
+      <p>Fresh, hot and delivered at lightning speed 🚀</p>
+      <button class="order-btn">Order Now</button>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories">
+    <div class="cat-card">🍕 Pizza</div>
+    <div class="cat-card">🍔 Burgers</div>
+    <div class="cat-card">🥗 Healthy</div>
+    <div class="cat-card">🥤 Beverages</div>
+    <div class="cat-card">🍩 Desserts</div>
+  </section>
+
+  <!-- Restaurant Grid -->
+  <h2 class="section-title">✨ Restaurants Near You</h2>
+  <section class="restaurant-grid">
+    <div class="restaurant-card">
+      <img src="https://images.squarespace-cdn.com/content/v1/6243bc37bb5b9d3775f552cc/a7147d77-c244-4c8a-9719-686ab68506f8/Dominos+Pizza.jpg" alt="Domino's Pizza">
+      <div class="rest-info">
+        <h3>Domino's Pizza</h3>
+        <p>⭐ 4.2 · Italian · 30 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb-qzol9i3_jBlvmuTrYK0LhMMqe08oFPLmg&s" alt="Burger King">
+      <div class="rest-info">
+        <h3>Burger King</h3>
+        <p>⭐ 4.0 · Fast Food · 25 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://bonmasala.com/wp-content/uploads/2022/10/mutton-biriyani-recipe.jpeg" alt="Paradise Biryani">
+      <div class="rest-info">
+        <h3>Paradise Biryani</h3>
+        <p>⭐ 4.5 · Biryani · 35 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_366/6e459adbdfed0210fd9bc118d5c46b8a" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Momo</h3>
+        <p>⭐ 4.6 · Momo · 30 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6byAqaBbNC3Wry-VBaTSbPUz9GccdcPJwdw&s" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Noodles</h3>
+        <p>⭐ 4.2 · Noodles · 35 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQAwI-oDBN9Z9KPcSMAXSlqTIlvGC-imEyOw&s" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Fried Rice</h3>
+        <p>⭐ 4.3 · Fried Rice · 36 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://t4.ftcdn.net/jpg/08/02/44/25/360_F_802442564_uHRiD5Lc3GUHoO4DJjjqtjOLj5Qwg5fC.jpg" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Veg Manchurian</h3>
+        <p>⭐ 4.6 · Veg Manchurian · 30 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://www.licious.in/blog/wp-content/uploads/2023/02/shutterstock_2205168763.jpg" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Mutton </h3>
+        <p>⭐ 4.3 · Mutton · 20 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNyY7xcP6zKpmuYXrsJJpDqGn_nybjM87KWA&s" alt="Starbucks">
+      <div class="rest-info">
+        <h3>White sauce pasta</h3>
+        <p>⭐ 4.8 · White sauce pasta · 40 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ2WY2YmIJtXrpmDToEHwJIOAcyBefjpFwXg&s" alt="Starbucks">
+      <div class="rest-info">
+        <h3> Paneer Tikka</h3>
+        <p>⭐ 4.3 · Paneer Tikka · 20 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://spicecravings.com/wp-content/uploads/2020/12/Paneer-kathi-Roll-Featured-1.jpg" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Paneer Roll</h3>
+        <p>⭐ 4.6 · Paneer Roll · 45 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSob3EerZuChoGLlNXmz5-YZSC4-W-fmFxXSA&s" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Rasgulla</h3>
+        <p>⭐ 4.7 · Rasgulla · 40 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzYD3fzBdT3VpyUzJp0gBJMdH3-pco5VZ7Qg&s" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Ice cream</h3>
+        <p>⭐ 4.5 · Ice cream · 20 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJjPRVM_kiN-kYzvqx1GGYw8A6dSxUaFUIIQ&s" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Masal Dosa</h3>
+        <p>⭐ 4.4 ·Masal Dosa  · 25 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2020/12/poori-puri-recipe.jpg" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Poori chhole</h3>
+        <p>⭐ 4.8 · Poori chhole  · 40 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL0EvG9IqUxKk88b8RmKE1Lap49ROE9Kk0rg&s" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Veg Biriyani</h3>
+        <p>⭐ 4.6 ·Veg Biriyani  · 42 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOwW1NJozZMtgGB1wAyO3PUxXkzgSLtQ78Cw&s" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Pav Bhaji</h3>
+        <p>⭐ 4.2 · Pav Bhaji · 30 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE1R4TEZqnzIPevce4x1LdM2n-6dieR7BqJQ&s" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Petis</h3>
+        <p>⭐ 4.0 · Petis· 20 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXjaoYwtKFKCHhmFfU6IrR80ItkasQ5r4TIg&s" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Veg Thali</h3>
+        <p>⭐ 4.3 · Veg Thali · 39 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdJvl5XyCqi9B1M6mZDnE0jDYZ6PPbFPGYfA&s" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Bara Itli Sambar</h3>
+        <p>⭐ 4.7 · Bara Itli Sambar· 15 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://c.ndtvimg.com/2023-04/ghgdqak8_poha_625x300_03_April_23.jpg" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Poha</h3>
+        <p>⭐ 4.9 · Poha · 36 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://img.clevup.in/360704/kurkuremomos-1746270878822.jpeg?width=600&format=webp" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Kudkure Momo</h3>
+        <p>⭐ 4.3 ·Kudkure Momo  · 36 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://www.simplyrecipes.com/thmb/Xzggu-Md45HKhhYSw4DK8tGlZ_I=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Simply-Recipes-Perfect-Popcorn-LEAD-41-4a75a18443ae45aa96053f30a3ed0a6b.JPG" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Popcorn</h3>
+        <p>⭐ 4.3 ·Popcorn · 20 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://www.hindustantimes.com/ht-img/img/2025/09/20/550x309/Sabudana_Khichdi_1736853679380_1758363737072.JPG" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Navratri lunchbox</h3>
+        <p>⭐ 4.9 · Navratri lunchbox · 36 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://sweetsimplemasala.com/wp-content/uploads/2023/05/OrangeBurfifeatureB_SweetSimpleMasala-1-480x270.jpg" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Saffron Burfi</h3>
+        <p>⭐ 4.6 · Saffron Burfi · 20 mins</p>
+      </div>
+    </div>
+    
+    <div class="restaurant-card">
+      <img src="https://mytastycurry.com/wp-content/uploads/2020/04/Cafe-style-cold-coffee-with-icecream.jpg" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Cold Coffee</h3>
+        <p>⭐ 4.3 ·Cold Coffee · 20 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://media-assets.swiggy.com/swiggy/image/upload/f_auto,q_auto,fl_lossy/3fff19b781a0092b6749f5ffbf11e249" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Gupchup</h3>
+        <p>⭐ 4.7 ·Gupchup  · 20 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEZPyUCahY71-wRTm81tXQuvuW_UwEM4asBg&s" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Noruks</h3>
+        <p>⭐ 4.9 · Noruks  · 39 mins</p>
+      </div>
+    </div>
+    
+    <div class="restaurant-card">
+      <img src="https://pipingpotcurry.com/wp-content/uploads/2023/12/Gulab-Jamun-Recipe-Piping-Pot-Curry.jpg" alt="Starbucks">
+      <div class="rest-info">
+        <h3></h3>
+        <p>⭐ 4.6 · Gulab Jamun · 30 mins</p>
+      </div>
+    </div>
+    <div class="restaurant-card">
+      <img src="https://www.bbassets.com/media/uploads/p/l/40328218_2-tasties-premium-modak.jpg" alt="Starbucks">
+      <div class="rest-info">
+        <h3>Modak</h3>
+        <p>⭐ 4.3 · Modak · 20 mins</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Swiggy Clone | Made with ❤️</p>
+  </footer>
+</body>
+</html>
